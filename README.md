@@ -2,7 +2,7 @@
 
 > A multi-service backend for managing drone fleets, missions and campaigns, with real-time telemetry ingestion, live video streaming and a drone simulator for testing.
 
-**Period:** Apr 2021 – Jun 2024 · **Role:** <!-- your role --> · **Team:** <!-- team size -->
+**Period:** Apr 2021 – Jun 2024 · **Role:** Backend Engineer · **Team:** Product engineering team
 
 ## Overview
 
@@ -12,9 +12,9 @@ The system exposes a REST API and real-time WebSocket channels to web and mobile
 
 ## My contribution
 
-- <!-- what you built or owned -->
-- <!-- what you built or owned -->
-- <!-- what you built or owned -->
+- Built event-driven services that connect drones to the platform through a message broker, queues and Celery workers
+- Implemented the real-time layer with Django Channels and geospatial models with PostGIS
+- Worked on the drone simulator for end-to-end testing, Pydantic message validation, and CI/CD with centralized logging
 
 ## Architecture
 
